@@ -10,3 +10,7 @@ data/processed/*
 
 *.log
 ~$*.xlsx
+
+# Raw and processed data files
+*.csv
+*.parquet
